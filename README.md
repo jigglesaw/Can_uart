@@ -8,8 +8,9 @@
 ---
 
 ## 🧩 Overview
-This project showcases a **basic CAN-to-UART bridge** built during my early embedded development days.  
+This project is a **basic CAN-to-UART bridge** built back during my early embedded development days.  
 It’s a minimal implementation that focuses on understanding **interrupt-driven communication**, **EEPROM data retention**, and **serial data flow** between CAN and UART.
+
 
 ---
 
